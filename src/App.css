@@ -274,6 +274,7 @@ tbody tr:hover {
 .header-cell {
   display: grid;
   gap: 8px;
+  min-width: 0;
 }
 
 .sort-button {
@@ -308,6 +309,9 @@ tbody tr:hover {
   font-size: 0.85rem;
   font-family: var(--font-body);
   background: rgba(248, 250, 252, 0.8);
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
 }
 
 .resizer {
